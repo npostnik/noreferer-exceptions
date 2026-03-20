@@ -1,6 +1,6 @@
 <?php
 
-namespace Np\NoreferrerExceptions\Frontend\Typolink;
+namespace Npostnik\NorefererExceptions\Frontend\Typolink;
 
 use TYPO3\CMS\Core\Site\Entity\Site;
 use TYPO3\CMS\Core\Http\ApplicationType;
