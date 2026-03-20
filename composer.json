@@ -2,7 +2,7 @@
     "name": "npostnik/noreferer-exceptions",
     "type": "typo3-cms-extension",
     "description": "noreferer exceptions - define friendly pages, where noreferer is not set",
-    "version": "v13.0.0",
+    "version": "v1.0.0",
     "authors": [
         {
             "name": "Natalia Postnikova",
